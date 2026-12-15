@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "3605",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3522",
+      "3633",
+      "3544",
+      "3523",
+      "3504"
+    ]
+  },
+  {
+    "id": "3641",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3523",
+      "3495",
+      "3499",
+      "3538",
+      "3554"
+    ]
+  },
+  {
+    "id": "3565",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.125,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3562",
+      "3495",
+      "3559",
+      "3558",
+      "3518"
+    ]
+  },
+  {
+    "id": "3587",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.16666666666666666,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3593",
+      "3529",
+      "3494",
+      "3499",
+      "3522"
+    ]
+  },
+  {
+    "id": "3498",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.5,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3502",
+      "3499",
+      "3495",
+      "3589",
+      "3560"
+    ]
+  },
+  {
+    "id": "3492",
+    "accident_type": "Community Impact",
+    "n_relevant": 2,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3633",
+      "3508",
+      "3520",
+      "3523",
+      "3583"
+    ]
+  },
+  {
+    "id": "3508",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.1111111111111111,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3528",
+      "3499",
+      "3536",
+      "3576"
+    ]
+  },
+  {
+    "id": "3501",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.125,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3544",
+      "3495",
+      "3529",
+      "3507",
+      "3515"
+    ]
+  },
+  {
+    "id": "3545",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3528",
+      "3520",
+      "3536",
+      "3502"
+    ]
+  },
+  {
+    "id": "3516",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3502",
+      "3545",
+      "3523",
+      "3492",
+      "3632"
+    ]
+  },
+  {
+    "id": "3612",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3613",
+      "3538",
+      "3611",
+      "3495",
+      "3543"
+    ]
+  },
+  {
+    "id": "3631",
+    "accident_type": "Community Impact",
+    "n_relevant": 2,
+    "mrr": 0.16666666666666666,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3612",
+      "3556",
+      "3529",
+      "3528",
+      "3523"
+    ]
+  },
+  {
+    "id": "3613",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3612",
+      "3581",
+      "3584",
+      "3626",
+      "3495"
+    ]
+  },
+  {
+    "id": "3540",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3523",
+      "3515",
+      "3509",
+      "3641"
+    ]
+  },
+  {
+    "id": "3620",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 1.0,
+    "recall@5": 0.1,
+    "top_ids": [
+      "3515",
+      "3495",
+      "3530",
+      "3523",
+      "3631"
+    ]
+  },
+  {
+    "id": "3515",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 1.0,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3556",
+      "3620",
+      "3632",
+      "3627",
+      "3495"
+    ]
+  },
+  {
+    "id": "3510",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.5,
+    "recall@5": 0.1111111111111111,
+    "top_ids": [
+      "3508",
+      "3544",
+      "3492",
+      "3502",
+      "3530"
+    ]
+  },
+  {
+    "id": "3567",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3631",
+      "3494",
+      "3612",
+      "3524",
+      "3576"
+    ]
+  },
+  {
+    "id": "3536",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.2222222222222222,
+    "top_ids": [
+      "3495",
+      "3531",
+      "3537",
+      "3554",
+      "3538"
+    ]
+  },
+  {
+    "id": "3494",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3516",
+      "3495",
+      "3613",
+      "3630",
+      "3626"
+    ]
+  },
+  {
+    "id": "3519",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3495",
+      "3527",
+      "3528",
+      "3518",
+      "3494"
+    ]
+  },
+  {
+    "id": "3544",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.5,
+    "recall@5": 0.2222222222222222,
+    "top_ids": [
+      "3495",
+      "3536",
+      "3501",
+      "3543",
+      "3505"
+    ]
+  },
+  {
+    "id": "3628",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3562",
+      "3519",
+      "3565",
+      "3544",
+      "3492"
+    ]
+  },
+  {
+    "id": "3530",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.16666666666666666,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3534",
+      "3538",
+      "3589",
+      "3536"
+    ]
+  },
+  {
+    "id": "3630",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 1.0,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3541",
+      "3495",
+      "3524",
+      "3535",
+      "3544"
+    ]
+  },
+  {
+    "id": "3534",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.1,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3524",
+      "3538",
+      "3633",
+      "3554"
+    ]
+  },
+  {
+    "id": "3584",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 1.0,
+    "recall@5": 0.1,
+    "top_ids": [
+      "3554",
+      "3495",
+      "3529",
+      "3531",
+      "3536"
+    ]
+  },
+  {
+    "id": "3627",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.1111111111111111,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3525",
+      "3495",
+      "3636",
+      "3632",
+      "3556"
+    ]
+  },
+  {
+    "id": "3518",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3492",
+      "3613",
+      "3529",
+      "3495",
+      "3523"
+    ]
+  },
+  {
+    "id": "3581",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3574",
+      "3613",
+      "3546",
+      "3523",
+      "3584"
+    ]
+  },
+  {
+    "id": "3558",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 1.0,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3626",
+      "3562",
+      "3565",
+      "3523",
+      "3530"
+    ]
+  },
+  {
+    "id": "3539",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.25,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3495",
+      "3538",
+      "3641",
+      "3518",
+      "3536"
+    ]
+  },
+  {
+    "id": "3611",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.5,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3495",
+      "3612",
+      "3531",
+      "3620",
+      "3508"
+    ]
+  },
+  {
+    "id": "3537",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.5,
+    "recall@5": 0.1111111111111111,
+    "top_ids": [
+      "3495",
+      "3536",
+      "3530",
+      "3531",
+      "3508"
+    ]
+  },
+  {
+    "id": "3521",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.125,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3633",
+      "3555",
+      "3535",
+      "3554",
+      "3515"
+    ]
+  },
+  {
+    "id": "3616",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.2,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3633",
+      "3631",
+      "3495",
+      "3574",
+      "3612"
+    ]
+  },
+  {
+    "id": "3541",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.11764705882352941,
+    "top_ids": [
+      "3524",
+      "3495",
+      "3518",
+      "3641",
+      "3529"
+    ]
+  },
+  {
+    "id": "3527",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3547",
+      "3581",
+      "3538",
+      "3498"
+    ]
+  },
+  {
+    "id": "3633",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3534",
+      "3544",
+      "3492",
+      "3628",
+      "3546"
+    ]
+  },
+  {
+    "id": "3503",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 1.0,
+    "recall@5": 0.16666666666666666,
+    "top_ids": [
+      "3614",
+      "3534",
+      "3533",
+      "3495",
+      "3633"
+    ]
+  },
+  {
+    "id": "3528",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3495",
+      "3587",
+      "3499",
+      "3537",
+      "3520"
+    ]
+  },
+  {
+    "id": "3560",
+    "accident_type": "Confined Space / Asphyxiation",
+    "n_relevant": 2,
+    "mrr": 0.5,
+    "recall@5": 0.5,
+    "top_ids": [
+      "3507",
+      "3549",
+      "3567",
+      "3495",
+      "3626"
+    ]
+  },
+  {
+    "id": "3548",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3495",
+      "3523",
+      "3508",
+      "3555",
+      "3558"
+    ]
+  },
+  {
+    "id": "3499",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.2,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3495",
+      "3587",
+      "3539",
+      "3529",
+      "3528"
+    ]
+  },
+  {
+    "id": "3529",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.25,
+    "recall@5": 0.11764705882352941,
+    "top_ids": [
+      "3587",
+      "3613",
+      "3495",
+      "3518",
+      "3626"
+    ]
+  },
+  {
+    "id": "3626",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.5,
+    "recall@5": 0.11764705882352941,
+    "top_ids": [
+      "3503",
+      "3529",
+      "3518",
+      "3587",
+      "3613"
+    ]
+  },
+  {
+    "id": "3636",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3637",
+      "3627",
+      "3631",
+      "3502",
+      "3524"
+    ]
+  },
+  {
+    "id": "3574",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3616",
+      "3534",
+      "3554",
+      "3562"
+    ]
+  },
+  {
+    "id": "3504",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.2,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3495",
+      "3633",
+      "3538",
+      "3554",
+      "3530"
+    ]
+  },
+  {
+    "id": "3555",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.5,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3495",
+      "3558",
+      "3536",
+      "3492",
+      "3524"
+    ]
+  },
+  {
+    "id": "3538",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.16666666666666666,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3492",
+      "3612",
+      "3584",
+      "3531"
+    ]
+  },
+  {
+    "id": "3580",
+    "accident_type": "Unspecified",
+    "n_relevant": 2,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3539",
+      "3530",
+      "3565",
+      "3516"
+    ]
+  },
+  {
+    "id": "3603",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 1.0,
+    "recall@5": 0.16666666666666666,
+    "top_ids": [
+      "3533",
+      "3630",
+      "3614",
+      "3510",
+      "3536"
+    ]
+  },
+  {
+    "id": "3507",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.25,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3531",
+      "3523",
+      "3502",
+      "3516",
+      "3501"
+    ]
+  },
+  {
+    "id": "3618",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.5,
+    "recall@5": 0.058823529411764705,
+    "top_ids": [
+      "3492",
+      "3626",
+      "3613",
+      "3544",
+      "3495"
+    ]
+  },
+  {
+    "id": "3562",
+    "accident_type": "Unspecified",
+    "n_relevant": 2,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.5,
+    "top_ids": [
+      "3628",
+      "3565",
+      "3559",
+      "3495",
+      "3519"
+    ]
+  },
+  {
+    "id": "3625",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3611",
+      "3495",
+      "3614",
+      "3613",
+      "3546"
+    ]
+  },
+  {
+    "id": "3523",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.25,
+    "recall@5": 0.08333333333333333,
+    "top_ids": [
+      "3524",
+      "3581",
+      "3499",
+      "3587",
+      "3534"
+    ]
+  },
+  {
+    "id": "3524",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.1,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3534",
+      "3523",
+      "3587",
+      "3554"
+    ]
+  },
+  {
+    "id": "3593",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3587",
+      "3495",
+      "3508",
+      "3529",
+      "3516"
+    ]
+  },
+  {
+    "id": "3547",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.5,
+    "recall@5": 0.2222222222222222,
+    "top_ids": [
+      "3495",
+      "3538",
+      "3527",
+      "3589",
+      "3536"
+    ]
+  },
+  {
+    "id": "3495",
+    "accident_type": "Community Impact",
+    "n_relevant": 2,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3554",
+      "3560",
+      "3528",
+      "3536",
+      "3555"
+    ]
+  },
+  {
+    "id": "3589",
+    "accident_type": "Hot Work - Explosion and Fire",
+    "n_relevant": 3,
+    "mrr": 0.1,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3554",
+      "3614",
+      "3495",
+      "3544",
+      "3529"
+    ]
+  },
+  {
+    "id": "3502",
+    "accident_type": "Hot Work - Explosion and Fire",
+    "n_relevant": 3,
+    "mrr": 1.0,
+    "recall@5": 0.3333333333333333,
+    "top_ids": [
+      "3589",
+      "3546",
+      "3495",
+      "3515",
+      "3531"
+    ]
+  },
+  {
+    "id": "3513",
+    "accident_type": "Hot Work - Explosion and Fire",
+    "n_relevant": 3,
+    "mrr": 0.1,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3516",
+      "3641",
+      "3546",
+      "3543",
+      "3495"
+    ]
+  },
+  {
+    "id": "3632",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 1.0,
+    "recall@5": 0.17647058823529413,
+    "top_ids": [
+      "3541",
+      "3539",
+      "3546",
+      "3495",
+      "3626"
+    ]
+  },
+  {
+    "id": "3522",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3587",
+      "3523",
+      "3520",
+      "3495",
+      "3576"
+    ]
+  },
+  {
+    "id": "3559",
+    "accident_type": "Unspecified",
+    "n_relevant": 2,
+    "mrr": 1.0,
+    "recall@5": 0.5,
+    "top_ids": [
+      "3562",
+      "3565",
+      "3589",
+      "3495",
+      "3628"
+    ]
+  },
+  {
+    "id": "3550",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3641",
+      "3531",
+      "3504",
+      "3633",
+      "3495"
+    ]
+  },
+  {
+    "id": "3554",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.1111111111111111,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3536",
+      "3524",
+      "3538",
+      "3531"
+    ]
+  },
+  {
+    "id": "3556",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.5,
+    "recall@5": 0.1,
+    "top_ids": [
+      "3627",
+      "3515",
+      "3525",
+      "3574",
+      "3631"
+    ]
+  },
+  {
+    "id": "3525",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.25,
+    "recall@5": 0.08333333333333333,
+    "top_ids": [
+      "3576",
+      "3593",
+      "3632",
+      "3587",
+      "3627"
+    ]
+  },
+  {
+    "id": "3586",
+    "accident_type": "Hot Work - Explosion and Fire",
+    "n_relevant": 3,
+    "mrr": 1.0,
+    "recall@5": 0.6666666666666666,
+    "top_ids": [
+      "3589",
+      "3611",
+      "3495",
+      "3502",
+      "3515"
+    ]
+  },
+  {
+    "id": "3505",
+    "accident_type": "Reactive Incident",
+    "n_relevant": 9,
+    "mrr": 0.5,
+    "recall@5": 0.2222222222222222,
+    "top_ids": [
+      "3495",
+      "3544",
+      "3524",
+      "3527",
+      "3543"
+    ]
+  },
+  {
+    "id": "3533",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3626",
+      "3495",
+      "3549",
+      "3530",
+      "3576"
+    ]
+  },
+  {
+    "id": "3572",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.5,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3611",
+      "3565",
+      "3546",
+      "3536",
+      "3618"
+    ]
+  },
+  {
+    "id": "3583",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 0.1111111111111111,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3527",
+      "3495",
+      "3554",
+      "3546",
+      "3584"
+    ]
+  },
+  {
+    "id": "3535",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3509",
+      "3495",
+      "3515",
+      "3544",
+      "3633"
+    ]
+  },
+  {
+    "id": "3546",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.25,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3495",
+      "3583",
+      "3625",
+      "3515",
+      "3509"
+    ]
+  },
+  {
+    "id": "3629",
+    "accident_type": "Release",
+    "n_relevant": 17,
+    "mrr": 1.0,
+    "recall@5": 0.29411764705882354,
+    "top_ids": [
+      "3534",
+      "3529",
+      "3555",
+      "3626",
+      "3539"
+    ]
+  },
+  {
+    "id": "3549",
+    "accident_type": "Confined Space / Asphyxiation",
+    "n_relevant": 2,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3495",
+      "3529",
+      "3534",
+      "3539",
+      "3530"
+    ]
+  },
+  {
+    "id": "3637",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.16666666666666666,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3636",
+      "3632",
+      "3614",
+      "3525",
+      "3495"
+    ]
+  },
+  {
+    "id": "3514",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.25,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3626",
+      "3518",
+      "3543",
+      "3516",
+      "3613"
+    ]
+  },
+  {
+    "id": "3576",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.5,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3525",
+      "3530",
+      "3495",
+      "3587",
+      "3536"
+    ]
+  },
+  {
+    "id": "3520",
+    "accident_type": "Confined Space / Asphyxiation",
+    "n_relevant": 2,
+    "mrr": 0.125,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3611",
+      "3589",
+      "3523",
+      "3524",
+      "3554"
+    ]
+  },
+  {
+    "id": "3509",
+    "accident_type": "Oil and Refining - Fire and Explosion",
+    "n_relevant": 10,
+    "mrr": 0.14285714285714285,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3540",
+      "3544",
+      "3495",
+      "3614",
+      "3499"
+    ]
+  },
+  {
+    "id": "3563",
+    "accident_type": "Flammable Vapor",
+    "n_relevant": 5,
+    "mrr": 0.3333333333333333,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3554",
+      "3495",
+      "3516",
+      "3502",
+      "3633"
+    ]
+  },
+  {
+    "id": "3614",
+    "accident_type": "Chemical Manufacturing - Fire and Explosion",
+    "n_relevant": 12,
+    "mrr": 0.125,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3529",
+      "3495",
+      "3515",
+      "3632",
+      "3589"
+    ]
+  },
+  {
+    "id": "3608",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.25,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3529",
+      "3589",
+      "3495",
+      "3641",
+      "3541"
+    ]
+  },
+  {
+    "id": "3577",
+    "accident_type": "Chemical Distribution - Fire and Explosion",
+    "n_relevant": 5,
+    "mrr": 0.2,
+    "recall@5": 0.2,
+    "top_ids": [
+      "3492",
+      "3538",
+      "3531",
+      "3523",
+      "3535"
+    ]
+  },
+  {
+    "id": "3531",
+    "accident_type": "Combustible Dust Explosion and Fire",
+    "n_relevant": 8,
+    "mrr": 0.25,
+    "recall@5": 0.125,
+    "top_ids": [
+      "3495",
+      "3536",
+      "3538",
+      "3528",
+      "3577"
+    ]
+  },
+  {
+    "id": "3617",
+    "accident_type": "Explosion and Fire",
+    "n_relevant": 5,
+    "mrr": 0.0,
+    "recall@5": 0.0,
+    "top_ids": [
+      "3541",
+      "3589",
+      "3495",
+      "3540",
+      "3531"
+    ]
+  }
+]

@@ -227,3 +227,51 @@ npm start
 - `src/lib/types.ts` — domain types (Equipment, ProductionLine, PlantAlert, ...)
 - `src/lib/mock-data.ts` — sample data until connection to the real DCS/SCADA
 - `confidential/` — confidential documents (such as patent reviews), which can only be committed in encrypted form (`.gpg`) — see `confidential/README.md`.
+
+---
+
+## Maturity level 5 evidence
+
+Validated prototype for **retrieval-augmented operator briefing / claim grounding** on **real public US CSB chemical investigation narratives** (not synthetic plant data; not live DCS; not NTSB aviation text).
+
+### Dataset
+- **Source:** US Chemical Safety and Hazard Investigation Board (CSB) completed investigation pages  
+  https://www.csb.gov/investigations/completed-investigations/?Type=2  
+- **Licence:** U.S. federal government work (generally public domain under 17 U.S.C. §105); confirm current csb.gov terms for reuse  
+- **Download date / checksum:** see `validation/data/processed/DATA_PROVENANCE.json` (`corpus_sha256`)  
+- **Usable corpus:** 93 cleaned investigation narratives after filtering short/failed pages (harvest errors logged in provenance)
+
+### How to reproduce (one command)
+```bash
+./validation/run_all.sh
+```
+This installs Python deps, runs tests, evaluates Random / TF-IDF / BM25 baselines, writes `results/results.json`, and regenerates `figures/fig1`–`fig5`.
+
+To re-download the public corpus first:
+```bash
+PYTHONPATH=validation python3 -m ioa_eval.download_csb
+./validation/run_all.sh
+```
+
+### Headline results (from `results/results.json`)
+Measured on the CSB corpus with query-sentence hold-out for identity retrieval, leave-gold-out same-type retrieval, temporal split (pre-2015 vs 2015+), and extractive briefing metrics:
+
+| Method | Identity MRR | Identity Recall@1 | Type LOO Recall@5 |
+|--------|-------------:|------------------:|------------------:|
+| Random | ~0.029 | (low) | ~0.054 |
+| TF-IDF | ~0.578 | — | ~0.097 |
+| BM25 | **~0.593** | **~0.527** | ~0.092 |
+
+Briefing (BM25, leave-gold-out top-5): claim support vs retrieved tokens ≈ 1.0 (near-tautological for extractive text); **gold groundedness ≈ 0.20**; planted unsupported false-alarm rate ≈ **0.065**; ROUGE-L vs gold-doc brief ≈ 0.17. Bootstrap 95% CIs are in `results/results.json`.
+
+### Limits (honest)
+- Public CSB web narratives only — **no** plant deployment, **no** closed-loop control, **no** clinical/DCS claims.
+- Extractive briefing (no paid generative LLM API) for full reproducibility.
+- Distinct corpus/task from AvGuard/UAVGuard (NTSB aviation): this study uses **chemical CSB** text for operator shift-briefing RAG.
+- Same-type Recall@5 remains modest on short, coarse-labeled narratives.
+
+### Code / artifacts
+- Pipeline: `validation/ioa_eval/`
+- Results: `results/results.json`
+- Figures: `figures/*.png`
+- Tests: `validation/tests/` (pytest)

@@ -1,0 +1,212 @@
+{
+  "source": "US Chemical Safety and Hazard Investigation Board (CSB) public website",
+  "source_url": "https://www.csb.gov/investigations/completed-investigations/?Type=2",
+  "sitemap_url": "https://www.csb.gov/sitemap.xml",
+  "licence": "U.S. government work; CSB content generally public domain as federal government work (17 U.S.C. \u00a7105). Confirm redistribution terms on csb.gov for secondary use.",
+  "download_date_utc": "2026-12-15T07:00:29.260312Z",
+  "n_matched": 131,
+  "n_usable": 97,
+  "n_errors": 33,
+  "errors": [
+    {
+      "id": "3606",
+      "name": "Aghorn Operating Inc. Waterflood Station Hydrogen Sulfide Release",
+      "url": "https://www.csb.gov/aghorn-operating-inc-waterflood-station-hydrogen-sulfide-release-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3594",
+      "name": "Arkema Inc. Chemical Plant Fire",
+      "url": "https://www.csb.gov/arkema-inc-chemical-plant-fire-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3552",
+      "name": "Barton Solvents Explosions and Fire",
+      "url": "https://www.csb.gov/barton-solvents-explosions-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3566",
+      "name": "CITGO Refinery Hydrofluoric Acid Release and Fire",
+      "url": "https://www.csb.gov/citgo-refinery-hydrofluoric-acid-release-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3557",
+      "name": "ConAgra Natural Gas Explosion and Ammonia Release",
+      "url": "https://www.csb.gov/conagra-natural-gas-explosion-and-ammonia-release/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3592",
+      "name": "Didion Milling Company Explosion and Fire",
+      "url": "https://www.csb.gov/didion-milling-company-explosion-and-fire-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3496",
+      "name": "Donaldson Enterprises, Inc. Fatal Fireworks Disassembly Explosion and Fire",
+      "url": "https://www.csb.gov/donaldson-enterprises-inc-fatal-fireworks-disassembly-explosion-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3551",
+      "name": "DPC Enterprises Festus Chlorine Release",
+      "url": "https://www.csb.gov/dpc-enterprises-festus-chlorine-release/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3570",
+      "name": "DuPont Belle Toxic Chemical Releases",
+      "url": "https://www.csb.gov/dupont-belle-toxic-chemical-releases-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3493",
+      "name": "E. I. DuPont De Nemours Co. Fatal Hotwork Explosion",
+      "url": "https://www.csb.gov/e-i-dupont-de-nemours-co-fatal-hotwork-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3511",
+      "name": "EQ Hazardous Waste Plant Explosions and Fire",
+      "url": "https://www.csb.gov/eq-hazardous-waste-plant-explosions-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3590",
+      "name": "ExxonMobil Baton Rouge Refinery Chemical Release and Fire",
+      "url": "https://www.csb.gov/exxonmobil-baton-rouge-refinery-chemical-release-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3582",
+      "name": "ExxonMobil Torrance Refinery Explosion",
+      "url": "https://www.csb.gov/exxonmobil-torrance-refinery-explosion-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3517",
+      "name": "Formosa Plastics Vinyl Chloride Explosion",
+      "url": "https://www.csb.gov/formosa-plastics-vinyl-chloride-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3579",
+      "name": "Freedom Industries Chemical Release",
+      "url": "https://www.csb.gov/freedom-industries-chemical-release-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3597",
+      "name": "Husky Energy Superior Refinery Explosion and Fire",
+      "url": "https://www.csb.gov/husky-energy-superior-refinery-explosion-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3553",
+      "name": "Improving Reactive Hazard Management",
+      "url": "https://www.csb.gov/improving-reactive-hazard-management/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3602",
+      "name": "Intercontinental Terminals Company (ITC) Tank Fire",
+      "url": "https://www.csb.gov/intercontinental-terminals-company-itc-tank-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3569",
+      "name": "Kleen Energy Natural Gas Explosion",
+      "url": "https://www.csb.gov/kleen-energy-natural-gas-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3598",
+      "name": "Kuraray Pasadena Release and Fire",
+      "url": "https://www.csb.gov/kuraray-pasadena-release-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3591",
+      "name": "Loy Lange Box Company Pressure Vessel Explosion",
+      "url": "https://www.csb.gov/loy-lange-box-company-pressure-vessel-explosion-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3573",
+      "name": "Macondo Blowout and Explosion",
+      "url": "https://www.csb.gov/macondo-blowout-and-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3588",
+      "name": "MGPI Processing, Inc. Toxic Chemical Release",
+      "url": "https://www.csb.gov/mgpi-processing-inc-toxic-chemical-release-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3575",
+      "name": "Millard Refrigerated Services Ammonia Release",
+      "url": "https://www.csb.gov/millard-refrigerated-services-ammonia-release/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3542",
+      "name": "Motiva Enterprises Sulfuric Acid Tank Explosion",
+      "url": "https://www.csb.gov/motiva-enterprises-sulfuric-acid-tank-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3568",
+      "name": "NDK Crystal Inc. Explosion with Offsite Fatality",
+      "url": "https://www.csb.gov/ndk-crystal-inc-explosion-with-offsite-fatality-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3615",
+      "name": "Optima Belle Explosion and Fire",
+      "url": "https://www.csb.gov/optima-belle-explosion-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3604",
+      "name": "Philadelphia Energy Solutions (PES) Refinery Fire and Explosions",
+      "url": "https://www.csb.gov/philadelphia-energy-solutions-pes-refinery-fire-and-explosions-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3595",
+      "name": "Pryor Trust Fatal Gas Well Blowout and Fire",
+      "url": "https://www.csb.gov/pryor-trust-fatal-gas-well-blowout-and-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3512",
+      "name": "Synthron Chemical Explosion",
+      "url": "https://www.csb.gov/synthron-chemical-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3500",
+      "name": "Texas Tech University Chemistry Lab Explosion",
+      "url": "https://www.csb.gov/texas-tech-university-chemistry-lab-explosion/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3578",
+      "name": "Williams Olefins Plant Explosion and Fire",
+      "url": "https://www.csb.gov/williams-olefins-plant-explosion-and-fire-/",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "3506",
+      "name": "Xcel Energy Company Hydroelectric Tunnel Fire",
+      "url": "https://www.csb.gov/xcel-energy-company-hydroelectric-tunnel-fire/",
+      "error": "HTTP Error 500: Internal Server Error"
+    }
+  ],
+  "corpus_sha256": "4056dc477bb796f3f18cf2e6b1640f3adf1f13b9e667f42aa4b6dad31fec424a",
+  "corpus_path": "/agent/repos/inno-fanavaran-ioa/validation/data/processed/csb_investigations.jsonl"
+}

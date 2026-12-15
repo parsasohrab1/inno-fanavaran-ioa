@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "3605",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16049382716049382,
+    "gold_groundedness": 0.17045454545454544,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3522",
+      "3633",
+      "3544",
+      "3523",
+      "3504"
+    ]
+  },
+  {
+    "id": "3641",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.11650485436893204,
+    "gold_groundedness": 0.14285714285714285,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3523",
+      "3495",
+      "3499",
+      "3538",
+      "3554"
+    ]
+  },
+  {
+    "id": "3565",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15384615384615383,
+    "gold_groundedness": 0.21212121212121213,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3562",
+      "3495",
+      "3559",
+      "3558",
+      "3518"
+    ]
+  },
+  {
+    "id": "3587",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.36220472440944884,
+    "gold_groundedness": 0.2692307692307692,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3593",
+      "3529",
+      "3494",
+      "3499",
+      "3522"
+    ]
+  },
+  {
+    "id": "3498",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17177914110429449,
+    "gold_groundedness": 0.15584415584415584,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3502",
+      "3499",
+      "3495",
+      "3589",
+      "3560"
+    ]
+  },
+  {
+    "id": "3492",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1746724890829694,
+    "gold_groundedness": 0.2222222222222222,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3633",
+      "3508",
+      "3520",
+      "3523",
+      "3583"
+    ]
+  },
+  {
+    "id": "3508",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1642512077294686,
+    "gold_groundedness": 0.1919191919191919,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3528",
+      "3499",
+      "3536",
+      "3576"
+    ]
+  },
+  {
+    "id": "3501",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16666666666666666,
+    "gold_groundedness": 0.17,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3544",
+      "3495",
+      "3529",
+      "3507",
+      "3515"
+    ]
+  },
+  {
+    "id": "3545",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.13333333333333333,
+    "gold_groundedness": 0.1574074074074074,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3528",
+      "3520",
+      "3536",
+      "3502"
+    ]
+  },
+  {
+    "id": "3516",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19913419913419914,
+    "gold_groundedness": 0.2524271844660194,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3502",
+      "3545",
+      "3523",
+      "3492",
+      "3632"
+    ]
+  },
+  {
+    "id": "3612",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.2087912087912088,
+    "gold_groundedness": 0.30120481927710846,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3613",
+      "3538",
+      "3611",
+      "3495",
+      "3543"
+    ]
+  },
+  {
+    "id": "3631",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15642458100558657,
+    "gold_groundedness": 0.24096385542168675,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3612",
+      "3556",
+      "3529",
+      "3528",
+      "3523"
+    ]
+  },
+  {
+    "id": "3613",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.21978021978021975,
+    "gold_groundedness": 0.2823529411764706,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3612",
+      "3581",
+      "3584",
+      "3626",
+      "3495"
+    ]
+  },
+  {
+    "id": "3540",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.13043478260869565,
+    "gold_groundedness": 0.1724137931034483,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3523",
+      "3515",
+      "3509",
+      "3641"
+    ]
+  },
+  {
+    "id": "3620",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15909090909090912,
+    "gold_groundedness": 0.18681318681318682,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3515",
+      "3495",
+      "3530",
+      "3523",
+      "3631"
+    ]
+  },
+  {
+    "id": "3515",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19512195121951217,
+    "gold_groundedness": 0.2231404958677686,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3556",
+      "3620",
+      "3632",
+      "3627",
+      "3495"
+    ]
+  },
+  {
+    "id": "3543",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14354066985645936,
+    "gold_groundedness": 0.21153846153846154,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3534",
+      "3549",
+      "3544",
+      "3556",
+      "3495"
+    ]
+  },
+  {
+    "id": "3510",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.10714285714285714,
+    "gold_groundedness": 0.18681318681318682,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3508",
+      "3544",
+      "3492",
+      "3502",
+      "3530"
+    ]
+  },
+  {
+    "id": "3567",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1226993865030675,
+    "gold_groundedness": 0.1518987341772152,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3631",
+      "3494",
+      "3612",
+      "3524",
+      "3576"
+    ]
+  },
+  {
+    "id": "3536",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.22598870056497175,
+    "gold_groundedness": 0.2962962962962963,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3531",
+      "3537",
+      "3554",
+      "3538"
+    ]
+  },
+  {
+    "id": "3494",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.125,
+    "gold_groundedness": 0.13186813186813187,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3516",
+      "3495",
+      "3613",
+      "3630",
+      "3626"
+    ]
+  },
+  {
+    "id": "3519",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16666666666666666,
+    "gold_groundedness": 0.15463917525773196,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3527",
+      "3528",
+      "3518",
+      "3494"
+    ]
+  },
+  {
+    "id": "3544",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19753086419753088,
+    "gold_groundedness": 0.26666666666666666,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3536",
+      "3501",
+      "3543",
+      "3505"
+    ]
+  },
+  {
+    "id": "3628",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20652173913043478,
+    "gold_groundedness": 0.2261904761904762,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3562",
+      "3519",
+      "3565",
+      "3544",
+      "3492"
+    ]
+  },
+  {
+    "id": "3530",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20276497695852536,
+    "gold_groundedness": 0.26436781609195403,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3534",
+      "3538",
+      "3589",
+      "3536"
+    ]
+  },
+  {
+    "id": "3630",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.12359550561797754,
+    "gold_groundedness": 0.14942528735632185,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3541",
+      "3495",
+      "3524",
+      "3535",
+      "3544"
+    ]
+  },
+  {
+    "id": "3534",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15609756097560976,
+    "gold_groundedness": 0.15053763440860216,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3524",
+      "3538",
+      "3633",
+      "3554"
+    ]
+  },
+  {
+    "id": "3584",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14468085106382977,
+    "gold_groundedness": 0.18446601941747573,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3554",
+      "3495",
+      "3529",
+      "3531",
+      "3536"
+    ]
+  },
+  {
+    "id": "3627",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15706806282722513,
+    "gold_groundedness": 0.1568627450980392,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3525",
+      "3495",
+      "3636",
+      "3632",
+      "3556"
+    ]
+  },
+  {
+    "id": "3518",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.2436548223350254,
+    "gold_groundedness": 0.2289156626506024,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3492",
+      "3613",
+      "3529",
+      "3495",
+      "3523"
+    ]
+  },
+  {
+    "id": "3581",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16091954022988506,
+    "gold_groundedness": 0.16326530612244897,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3574",
+      "3613",
+      "3546",
+      "3523",
+      "3584"
+    ]
+  },
+  {
+    "id": "3558",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.18181818181818182,
+    "gold_groundedness": 0.1686746987951807,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3626",
+      "3562",
+      "3565",
+      "3523",
+      "3530"
+    ]
+  },
+  {
+    "id": "3539",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1809045226130653,
+    "gold_groundedness": 0.21739130434782608,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3538",
+      "3641",
+      "3518",
+      "3536"
+    ]
+  },
+  {
+    "id": "3611",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20454545454545453,
+    "gold_groundedness": 0.18181818181818182,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3612",
+      "3531",
+      "3620",
+      "3508"
+    ]
+  },
+  {
+    "id": "3537",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.2486486486486487,
+    "gold_groundedness": 0.2878787878787879,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3536",
+      "3530",
+      "3531",
+      "3508"
+    ]
+  },
+  {
+    "id": "3521",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16091954022988508,
+    "gold_groundedness": 0.18823529411764706,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3633",
+      "3555",
+      "3535",
+      "3554",
+      "3515"
+    ]
+  },
+  {
+    "id": "3616",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1,
+    "gold_groundedness": 0.13636363636363635,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3633",
+      "3631",
+      "3495",
+      "3574",
+      "3612"
+    ]
+  },
+  {
+    "id": "3541",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1452991452991453,
+    "gold_groundedness": 0.14,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3524",
+      "3495",
+      "3518",
+      "3641",
+      "3529"
+    ]
+  },
+  {
+    "id": "3527",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1688888888888889,
+    "gold_groundedness": 0.2826086956521739,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3547",
+      "3581",
+      "3538",
+      "3498"
+    ]
+  },
+  {
+    "id": "3633",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17721518987341772,
+    "gold_groundedness": 0.2236842105263158,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3534",
+      "3544",
+      "3492",
+      "3628",
+      "3546"
+    ]
+  },
+  {
+    "id": "3503",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.163265306122449,
+    "gold_groundedness": 0.2222222222222222,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3614",
+      "3534",
+      "3533",
+      "3495",
+      "3633"
+    ]
+  },
+  {
+    "id": "3528",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.2105263157894737,
+    "gold_groundedness": 0.21428571428571427,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3587",
+      "3499",
+      "3537",
+      "3520"
+    ]
+  },
+  {
+    "id": "3560",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.11594202898550725,
+    "gold_groundedness": 0.1875,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3507",
+      "3549",
+      "3567",
+      "3495",
+      "3626"
+    ]
+  },
+  {
+    "id": "3548",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.09821428571428571,
+    "gold_groundedness": 0.13636363636363635,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3523",
+      "3508",
+      "3555",
+      "3558"
+    ]
+  },
+  {
+    "id": "3499",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.18811881188118812,
+    "gold_groundedness": 0.18421052631578946,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3587",
+      "3539",
+      "3529",
+      "3528"
+    ]
+  },
+  {
+    "id": "3529",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.25409836065573765,
+    "gold_groundedness": 0.24050632911392406,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3587",
+      "3613",
+      "3495",
+      "3518",
+      "3626"
+    ]
+  },
+  {
+    "id": "3626",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20606060606060606,
+    "gold_groundedness": 0.2727272727272727,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3503",
+      "3529",
+      "3518",
+      "3587",
+      "3613"
+    ]
+  },
+  {
+    "id": "3636",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15662650602409636,
+    "gold_groundedness": 0.17204301075268819,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3637",
+      "3627",
+      "3631",
+      "3502",
+      "3524"
+    ]
+  },
+  {
+    "id": "3574",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19230769230769232,
+    "gold_groundedness": 0.1956521739130435,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3616",
+      "3534",
+      "3554",
+      "3562"
+    ]
+  },
+  {
+    "id": "3504",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.13793103448275862,
+    "gold_groundedness": 0.16363636363636364,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3633",
+      "3538",
+      "3554",
+      "3530"
+    ]
+  },
+  {
+    "id": "3555",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1589958158995816,
+    "gold_groundedness": 0.18095238095238095,
+    "planted_unsupported_accepted": true,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3558",
+      "3536",
+      "3492",
+      "3524"
+    ]
+  },
+  {
+    "id": "3538",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.23333333333333334,
+    "gold_groundedness": 0.1926605504587156,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3492",
+      "3612",
+      "3584",
+      "3531"
+    ]
+  },
+  {
+    "id": "3580",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.11891891891891893,
+    "gold_groundedness": 0.1134020618556701,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3539",
+      "3530",
+      "3565",
+      "3516"
+    ]
+  },
+  {
+    "id": "3603",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.13846153846153847,
+    "gold_groundedness": 0.17105263157894737,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3533",
+      "3630",
+      "3614",
+      "3510",
+      "3536"
+    ]
+  },
+  {
+    "id": "3507",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15217391304347827,
+    "gold_groundedness": 0.22988505747126436,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3531",
+      "3523",
+      "3502",
+      "3516",
+      "3501"
+    ]
+  },
+  {
+    "id": "3618",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17045454545454544,
+    "gold_groundedness": 0.16666666666666666,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3492",
+      "3626",
+      "3613",
+      "3544",
+      "3495"
+    ]
+  },
+  {
+    "id": "3562",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16501650165016502,
+    "gold_groundedness": 0.24761904761904763,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3628",
+      "3565",
+      "3559",
+      "3495",
+      "3519"
+    ]
+  },
+  {
+    "id": "3625",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14388489208633093,
+    "gold_groundedness": 0.13513513513513514,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3611",
+      "3495",
+      "3614",
+      "3613",
+      "3546"
+    ]
+  },
+  {
+    "id": "3523",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.18834080717488788,
+    "gold_groundedness": 0.2361111111111111,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3524",
+      "3581",
+      "3499",
+      "3587",
+      "3534"
+    ]
+  },
+  {
+    "id": "3524",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20952380952380953,
+    "gold_groundedness": 0.19540229885057472,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3534",
+      "3523",
+      "3587",
+      "3554"
+    ]
+  },
+  {
+    "id": "3593",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.10169491525423728,
+    "gold_groundedness": 0.16129032258064516,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3587",
+      "3495",
+      "3508",
+      "3529",
+      "3516"
+    ]
+  },
+  {
+    "id": "3547",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15609756097560976,
+    "gold_groundedness": 0.2,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3538",
+      "3527",
+      "3589",
+      "3536"
+    ]
+  },
+  {
+    "id": "3495",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17741935483870971,
+    "gold_groundedness": 0.21839080459770116,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3554",
+      "3560",
+      "3528",
+      "3536",
+      "3555"
+    ]
+  },
+  {
+    "id": "3589",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1171171171171171,
+    "gold_groundedness": 0.21495327102803738,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3554",
+      "3614",
+      "3495",
+      "3544",
+      "3529"
+    ]
+  },
+  {
+    "id": "3502",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.25339366515837103,
+    "gold_groundedness": 0.26666666666666666,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3589",
+      "3546",
+      "3495",
+      "3515",
+      "3531"
+    ]
+  },
+  {
+    "id": "3513",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.21428571428571427,
+    "gold_groundedness": 0.18571428571428572,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3516",
+      "3641",
+      "3546",
+      "3543",
+      "3495"
+    ]
+  },
+  {
+    "id": "3632",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17543859649122806,
+    "gold_groundedness": 0.27906976744186046,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3541",
+      "3539",
+      "3546",
+      "3495",
+      "3626"
+    ]
+  },
+  {
+    "id": "3522",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19289340101522845,
+    "gold_groundedness": 0.21333333333333335,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3587",
+      "3523",
+      "3520",
+      "3495",
+      "3576"
+    ]
+  },
+  {
+    "id": "3559",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.09473684210526315,
+    "gold_groundedness": 0.12244897959183673,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3562",
+      "3565",
+      "3589",
+      "3495",
+      "3628"
+    ]
+  },
+  {
+    "id": "3550",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.13114754098360656,
+    "gold_groundedness": 0.14285714285714285,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3641",
+      "3531",
+      "3504",
+      "3633",
+      "3495"
+    ]
+  },
+  {
+    "id": "3554",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14503816793893132,
+    "gold_groundedness": 0.23529411764705882,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3536",
+      "3524",
+      "3538",
+      "3531"
+    ]
+  },
+  {
+    "id": "3556",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16080402010050251,
+    "gold_groundedness": 0.19767441860465115,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3627",
+      "3515",
+      "3525",
+      "3574",
+      "3631"
+    ]
+  },
+  {
+    "id": "3525",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.21052631578947367,
+    "gold_groundedness": 0.23595505617977527,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3576",
+      "3593",
+      "3632",
+      "3587",
+      "3627"
+    ]
+  },
+  {
+    "id": "3586",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17500000000000002,
+    "gold_groundedness": 0.23943661971830985,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3589",
+      "3611",
+      "3495",
+      "3502",
+      "3515"
+    ]
+  },
+  {
+    "id": "3505",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.10891089108910891,
+    "gold_groundedness": 0.14423076923076922,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3544",
+      "3524",
+      "3527",
+      "3543"
+    ]
+  },
+  {
+    "id": "3533",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.12290502793296088,
+    "gold_groundedness": 0.16853932584269662,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3626",
+      "3495",
+      "3549",
+      "3530",
+      "3576"
+    ]
+  },
+  {
+    "id": "3572",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.16000000000000003,
+    "gold_groundedness": 0.1375,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3611",
+      "3565",
+      "3546",
+      "3536",
+      "3618"
+    ]
+  },
+  {
+    "id": "3583",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14655172413793102,
+    "gold_groundedness": 0.1834862385321101,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3527",
+      "3495",
+      "3554",
+      "3546",
+      "3584"
+    ]
+  },
+  {
+    "id": "3535",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1896551724137931,
+    "gold_groundedness": 0.20618556701030927,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3509",
+      "3495",
+      "3515",
+      "3544",
+      "3633"
+    ]
+  },
+  {
+    "id": "3546",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17258883248730963,
+    "gold_groundedness": 0.20430107526881722,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3583",
+      "3625",
+      "3515",
+      "3509"
+    ]
+  },
+  {
+    "id": "3629",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.1571428571428571,
+    "gold_groundedness": 0.17333333333333334,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3534",
+      "3529",
+      "3555",
+      "3626",
+      "3539"
+    ]
+  },
+  {
+    "id": "3549",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.169811320754717,
+    "gold_groundedness": 0.26582278481012656,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3529",
+      "3534",
+      "3539",
+      "3530"
+    ]
+  },
+  {
+    "id": "3637",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.25641025641025644,
+    "gold_groundedness": 0.2682926829268293,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3636",
+      "3632",
+      "3614",
+      "3525",
+      "3495"
+    ]
+  },
+  {
+    "id": "3514",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.19999999999999998,
+    "gold_groundedness": 0.23333333333333334,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3626",
+      "3518",
+      "3543",
+      "3516",
+      "3613"
+    ]
+  },
+  {
+    "id": "3576",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17721518987341772,
+    "gold_groundedness": 0.23170731707317074,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3525",
+      "3530",
+      "3495",
+      "3587",
+      "3536"
+    ]
+  },
+  {
+    "id": "3520",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17877094972067037,
+    "gold_groundedness": 0.24050632911392406,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3611",
+      "3589",
+      "3523",
+      "3524",
+      "3554"
+    ]
+  },
+  {
+    "id": "3509",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17142857142857143,
+    "gold_groundedness": 0.17204301075268819,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3540",
+      "3544",
+      "3495",
+      "3614",
+      "3499"
+    ]
+  },
+  {
+    "id": "3563",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15217391304347827,
+    "gold_groundedness": 0.1978021978021978,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3554",
+      "3495",
+      "3516",
+      "3502",
+      "3633"
+    ]
+  },
+  {
+    "id": "3614",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15384615384615383,
+    "gold_groundedness": 0.2621359223300971,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3529",
+      "3495",
+      "3515",
+      "3632",
+      "3589"
+    ]
+  },
+  {
+    "id": "3608",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.17073170731707318,
+    "gold_groundedness": 0.14130434782608695,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3529",
+      "3589",
+      "3495",
+      "3641",
+      "3541"
+    ]
+  },
+  {
+    "id": "3577",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.14606741573033707,
+    "gold_groundedness": 0.16161616161616163,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3492",
+      "3538",
+      "3531",
+      "3523",
+      "3535"
+    ]
+  },
+  {
+    "id": "3531",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.20091324200913244,
+    "gold_groundedness": 0.25,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3495",
+      "3536",
+      "3538",
+      "3528",
+      "3577"
+    ]
+  },
+  {
+    "id": "3617",
+    "claim_supported_rate": 1.0,
+    "mean_support": 1.0,
+    "rouge_l_f1_vs_gold_doc_brief": 0.15469613259668508,
+    "gold_groundedness": 0.19318181818181818,
+    "planted_unsupported_accepted": false,
+    "n_sentences": 5,
+    "retrieved_ids": [
+      "3541",
+      "3589",
+      "3495",
+      "3540",
+      "3531"
+    ]
+  }
+]

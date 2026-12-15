@@ -1,0 +1,738 @@
+{
+  "product": "ioa",
+  "maturity_level": 5,
+  "task": "Retrieval-augmented chemical-process operator briefing / claim grounding on public US CSB investigation narratives (not live DCS; not NTSB/aviation)",
+  "dataset": {
+    "name": "US CSB completed investigation page narratives",
+    "source_url": "https://www.csb.gov/investigations/completed-investigations/?Type=2",
+    "licence": "U.S. government work; CSB content generally public domain as federal government work (17 U.S.C. \u00a7105). Confirm redistribution terms on csb.gov for secondary use.",
+    "download_date_utc": "2026-12-15T07:00:29.260312Z",
+    "corpus_sha256": "4056dc477bb796f3f18cf2e6b1640f3adf1f13b9e667f42aa4b6dad31fec424a",
+    "n_raw_usable": 97,
+    "n_docs": 93,
+    "n_train_pre_2015": 66,
+    "n_test_from_2015": 27,
+    "accident_type_counts": {
+      "Release": 18,
+      "Chemical Manufacturing - Fire and Explosion": 13,
+      "Oil and Refining - Fire and Explosion": 11,
+      "Reactive Incident": 10,
+      "Combustible Dust Explosion and Fire": 9,
+      "Flammable Vapor": 6,
+      "Chemical Distribution - Fire and Explosion": 6,
+      "Explosion and Fire": 6,
+      "Hot Work - Explosion and Fire": 4,
+      "Community Impact": 3,
+      "Unspecified": 3,
+      "Confined Space / Asphyxiation": 3,
+      "Oil and Refining - Reactive Incident": 1
+    }
+  },
+  "run_utc": "2026-12-15T07:03:43.696748+00:00",
+  "splits": {
+    "identity_retrieval": "query=masked narrative prefix; indexed docs omit those query sentences (non-trivial self-retrieval)",
+    "type_loo": "leave-gold-out; relevant=other same accident_type",
+    "external_temporal": "identity metrics separately on pre-2015 vs 2015+",
+    "briefing": "extractive briefing from top-5 LOO docs; claim support vs retrieved tokens; ROUGE-L vs gold-doc briefing; gold groundedness = briefing token overlap with true narrative"
+  },
+  "methods": {
+    "random": {
+      "identity_retrieval": {
+        "mrr": {
+          "mean": 0.02856716163167776,
+          "ci95": [
+            0.010449095408772827,
+            0.05681974313022699
+          ],
+          "n": 93
+        },
+        "recall@1": {
+          "mean": 0.010752688172043012,
+          "ci95": [
+            0.0,
+            0.03225806451612903
+          ],
+          "n": 93
+        },
+        "recall@5": {
+          "mean": 0.053763440860215055,
+          "ci95": [
+            0.010752688172043012,
+            0.10752688172043011
+          ],
+          "n": 93
+        },
+        "precision@5": {
+          "mean": 0.010752688172043012,
+          "ci95": [
+            0.002150537634408602,
+            0.021505376344086023
+          ],
+          "n": 93
+        },
+        "ndcg@5": {
+          "mean": 0.02833396484533193,
+          "ci95": [
+            0.004630930731971968,
+            0.061316531199165185
+          ],
+          "n": 93
+        }
+      },
+      "type_loo_retrieval": {
+        "mrr": {
+          "mean": 0.2556547619047619,
+          "ci95": [
+            0.19312176501035197,
+            0.3231707211870255
+          ],
+          "n": 92
+        },
+        "recall@5": {
+          "mean": 0.054209292412617224,
+          "ci95": [
+            0.03780881464904803,
+            0.07361239876385337
+          ],
+          "n": 92
+        },
+        "precision@5": {
+          "mean": 0.11521739130434783,
+          "ci95": [
+            0.08255434782608695,
+            0.15217391304347824
+          ],
+          "n": 92
+        },
+        "ndcg@5": {
+          "mean": 0.11944356634780826,
+          "ci95": [
+            0.08383100897920204,
+            0.1584392056793946
+          ],
+          "n": 92
+        }
+      },
+      "briefing": {
+        "claim_supported_rate": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "mean_token_support": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "rouge_l_f1": {
+          "mean": 0.14565196307682446,
+          "ci95": [
+            0.13976350130610285,
+            0.15192504103543814
+          ],
+          "n": 93
+        },
+        "gold_groundedness": {
+          "mean": 0.16408132847133097,
+          "ci95": [
+            0.15456409640303484,
+            0.17405810478492453
+          ],
+          "n": 93
+        },
+        "planted_unsupported_false_alarm_rate": {
+          "mean": 0.010752688172043012,
+          "ci95": [
+            0.0,
+            0.03225806451612903
+          ],
+          "n": 93
+        }
+      },
+      "temporal_identity_pre_cutoff": {
+        "mrr": {
+          "mean": 0.05698051948051948,
+          "ci95": [
+            0.024776334776334775,
+            0.0962369227994228
+          ],
+          "n": 66
+        },
+        "recall@1": {
+          "mean": 0.015151515151515152,
+          "ci95": [
+            0.0,
+            0.045454545454545456
+          ],
+          "n": 66
+        },
+        "recall@5": {
+          "mean": 0.10606060606060606,
+          "ci95": [
+            0.030303030303030304,
+            0.18181818181818182
+          ],
+          "n": 66
+        },
+        "precision@5": {
+          "mean": 0.02121212121212121,
+          "ci95": [
+            0.006060606060606061,
+            0.03636363636363637
+          ],
+          "n": 66
+        },
+        "ndcg@5": {
+          "mean": 0.05706043157859586,
+          "ci95": [
+            0.018895611054702374,
+            0.10148503442113327
+          ],
+          "n": 66
+        }
+      },
+      "temporal_identity_post_cutoff": {
+        "mrr": {
+          "mean": 0.14129923574368017,
+          "ci95": [
+            0.06736845972957084,
+            0.22947898295120514
+          ],
+          "n": 27
+        },
+        "recall@1": {
+          "mean": 0.037037037037037035,
+          "ci95": [
+            0.0,
+            0.1111111111111111
+          ],
+          "n": 27
+        },
+        "recall@5": {
+          "mean": 0.25925925925925924,
+          "ci95": [
+            0.1111111111111111,
+            0.4083333333333325
+          ],
+          "n": 27
+        },
+        "precision@5": {
+          "mean": 0.05185185185185186,
+          "ci95": [
+            0.022222222222222227,
+            0.08166666666666651
+          ],
+          "n": 27
+        },
+        "ndcg@5": {
+          "mean": 0.1510884767574389,
+          "ci95": [
+            0.05621416891874071,
+            0.2511384319155513
+          ],
+          "n": 27
+        }
+      },
+      "n_identity_queries": 93,
+      "n_type_queries": 92,
+      "n_briefing_queries": 93
+    },
+    "tfidf": {
+      "identity_retrieval": {
+        "mrr": {
+          "mean": 0.5778033794162827,
+          "ci95": [
+            0.48319828469022014,
+            0.6641218637992833
+          ],
+          "n": 93
+        },
+        "recall@1": {
+          "mean": 0.5053763440860215,
+          "ci95": [
+            0.40860215053763443,
+            0.6021505376344086
+          ],
+          "n": 93
+        },
+        "recall@5": {
+          "mean": 0.6666666666666666,
+          "ci95": [
+            0.5698924731182796,
+            0.7634408602150538
+          ],
+          "n": 93
+        },
+        "precision@5": {
+          "mean": 0.1333333333333333,
+          "ci95": [
+            0.11397849462365589,
+            0.15268817204301072
+          ],
+          "n": 93
+        },
+        "ndcg@5": {
+          "mean": 0.5967300768543125,
+          "ci95": [
+            0.5040197204968468,
+            0.6848943293398169
+          ],
+          "n": 93
+        }
+      },
+      "type_loo_retrieval": {
+        "mrr": {
+          "mean": 0.29551846100759144,
+          "ci95": [
+            0.23577693668046928,
+            0.36419459541062804
+          ],
+          "n": 92
+        },
+        "recall@5": {
+          "mean": 0.09693627450980392,
+          "ci95": [
+            0.06982674410343846,
+            0.12809680484512645
+          ],
+          "n": 92
+        },
+        "precision@5": {
+          "mean": 0.14782608695652172,
+          "ci95": [
+            0.11521739130434783,
+            0.18260869565217389
+          ],
+          "n": 92
+        },
+        "ndcg@5": {
+          "mean": 0.1561057776846547,
+          "ci95": [
+            0.11916655858632855,
+            0.19664643111809982
+          ],
+          "n": 92
+        }
+      },
+      "briefing": {
+        "claim_supported_rate": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "mean_token_support": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "rouge_l_f1": {
+          "mean": 0.17806359656856963,
+          "ci95": [
+            0.16986326139691782,
+            0.18657430078549225
+          ],
+          "n": 93
+        },
+        "gold_groundedness": {
+          "mean": 0.21223051945044133,
+          "ci95": [
+            0.20049706359943725,
+            0.22429421873850722
+          ],
+          "n": 93
+        },
+        "planted_unsupported_false_alarm_rate": {
+          "mean": 0.021505376344086023,
+          "ci95": [
+            0.0,
+            0.053763440860215055
+          ],
+          "n": 93
+        }
+      },
+      "temporal_identity_pre_cutoff": {
+        "mrr": {
+          "mean": 0.5126863876863877,
+          "ci95": [
+            0.4048505892255892,
+            0.6212121212121212
+          ],
+          "n": 66
+        },
+        "recall@1": {
+          "mean": 0.4393939393939394,
+          "ci95": [
+            0.3333333333333333,
+            0.5606060606060606
+          ],
+          "n": 66
+        },
+        "recall@5": {
+          "mean": 0.5909090909090909,
+          "ci95": [
+            0.4696969696969697,
+            0.7121212121212122
+          ],
+          "n": 66
+        },
+        "precision@5": {
+          "mean": 0.1181818181818182,
+          "ci95": [
+            0.09393939393939395,
+            0.1424242424242424
+          ],
+          "n": 66
+        },
+        "ndcg@5": {
+          "mean": 0.5239031544795292,
+          "ci95": [
+            0.4101413596885951,
+            0.6340859420196772
+          ],
+          "n": 66
+        }
+      },
+      "temporal_identity_post_cutoff": {
+        "mrr": {
+          "mean": 0.7532333921222809,
+          "ci95": [
+            0.6121252204585538,
+            0.8827417695473251
+          ],
+          "n": 27
+        },
+        "recall@1": {
+          "mean": 0.7037037037037037,
+          "ci95": [
+            0.5555555555555556,
+            0.8518518518518519
+          ],
+          "n": 27
+        },
+        "recall@5": {
+          "mean": 0.8148148148148148,
+          "ci95": [
+            0.6666666666666666,
+            0.926851851851851
+          ],
+          "n": 27
+        },
+        "precision@5": {
+          "mean": 0.16296296296296298,
+          "ci95": [
+            0.13333333333333336,
+            0.18537037037037024
+          ],
+          "n": 27
+        },
+        "ndcg@5": {
+          "mean": 0.7615409745053648,
+          "ci95": [
+            0.6133928263572167,
+            0.8912347925071487
+          ],
+          "n": 27
+        }
+      },
+      "n_identity_queries": 93,
+      "n_type_queries": 92,
+      "n_briefing_queries": 93
+    },
+    "bm25": {
+      "identity_retrieval": {
+        "mrr": {
+          "mean": 0.5930704898446835,
+          "ci95": [
+            0.5038500597371566,
+            0.678853046594982
+          ],
+          "n": 93
+        },
+        "recall@1": {
+          "mean": 0.5268817204301075,
+          "ci95": [
+            0.41935483870967744,
+            0.6236559139784946
+          ],
+          "n": 93
+        },
+        "recall@5": {
+          "mean": 0.6774193548387096,
+          "ci95": [
+            0.5806451612903226,
+            0.7634408602150538
+          ],
+          "n": 93
+        },
+        "precision@5": {
+          "mean": 0.13548387096774192,
+          "ci95": [
+            0.11612903225806448,
+            0.15268817204301072
+          ],
+          "n": 93
+        },
+        "ndcg@5": {
+          "mean": 0.6081643455472885,
+          "ci95": [
+            0.5156073163575813,
+            0.6968343740505025
+          ],
+          "n": 93
+        }
+      },
+      "type_loo_retrieval": {
+        "mrr": {
+          "mean": 0.30973516218081437,
+          "ci95": [
+            0.2446669038992409,
+            0.3729413604209799
+          ],
+          "n": 92
+        },
+        "recall@5": {
+          "mean": 0.09172882921284453,
+          "ci95": [
+            0.06642885052571754,
+            0.1200377415458937
+          ],
+          "n": 92
+        },
+        "precision@5": {
+          "mean": 0.14565217391304344,
+          "ci95": [
+            0.1108695652173913,
+            0.18048913043478257
+          ],
+          "n": 92
+        },
+        "ndcg@5": {
+          "mean": 0.15579050373515496,
+          "ci95": [
+            0.11551582752444411,
+            0.1970397094523088
+          ],
+          "n": 92
+        }
+      },
+      "briefing": {
+        "claim_supported_rate": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "mean_token_support": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n": 93
+        },
+        "rouge_l_f1": {
+          "mean": 0.170131716332018,
+          "ci95": [
+            0.16209612007528584,
+            0.1794140080185659
+          ],
+          "n": 93
+        },
+        "gold_groundedness": {
+          "mean": 0.2011636615549638,
+          "ci95": [
+            0.19250869563538522,
+            0.21006511503073116
+          ],
+          "n": 93
+        },
+        "planted_unsupported_false_alarm_rate": {
+          "mean": 0.06451612903225806,
+          "ci95": [
+            0.021505376344086023,
+            0.11827956989247312
+          ],
+          "n": 93
+        }
+      },
+      "temporal_identity_pre_cutoff": {
+        "mrr": {
+          "mean": 0.5654040404040404,
+          "ci95": [
+            0.4594444444444445,
+            0.6702146464646465
+          ],
+          "n": 66
+        },
+        "recall@1": {
+          "mean": 0.48484848484848486,
+          "ci95": [
+            0.36363636363636365,
+            0.5912878787878785
+          ],
+          "n": 66
+        },
+        "recall@5": {
+          "mean": 0.696969696969697,
+          "ci95": [
+            0.5757575757575758,
+            0.803030303030303
+          ],
+          "n": 66
+        },
+        "precision@5": {
+          "mean": 0.13939393939393938,
+          "ci95": [
+            0.11515151515151516,
+            0.16060606060606059
+          ],
+          "n": 66
+        },
+        "ndcg@5": {
+          "mean": 0.59186989565064,
+          "ci95": [
+            0.48183185721285615,
+            0.6957638188860225
+          ],
+          "n": 66
+        }
+      },
+      "temporal_identity_post_cutoff": {
+        "mrr": {
+          "mean": 0.7522045855379189,
+          "ci95": [
+            0.5961199294532628,
+            0.8818562610229277
+          ],
+          "n": 27
+        },
+        "recall@1": {
+          "mean": 0.7037037037037037,
+          "ci95": [
+            0.5185185185185185,
+            0.8518518518518519
+          ],
+          "n": 27
+        },
+        "recall@5": {
+          "mean": 0.7777777777777778,
+          "ci95": [
+            0.6296296296296297,
+            0.9259259259259259
+          ],
+          "n": 27
+        },
+        "precision@5": {
+          "mean": 0.15555555555555556,
+          "ci95": [
+            0.12592592592592594,
+            0.18518518518518523
+          ],
+          "n": 27
+        },
+        "ndcg@5": {
+          "mean": 0.7455899908730169,
+          "ci95": [
+            0.5837725743386265,
+            0.8888888888888888
+          ],
+          "n": 27
+        }
+      },
+      "n_identity_queries": 93,
+      "n_type_queries": 92,
+      "n_briefing_queries": 93
+    }
+  },
+  "limits": [
+    "Public CSB web narratives, not plant DCS/SCADA streams or proprietary SOPs.",
+    "No closed-loop control, no live operator deployment claims.",
+    "Extractive briefing only (no generative LLM API) for reproducibility.",
+    "Extractive claim-support vs retrieved tokens is near-tautological; interpret with planted-unsupported false-alarm rate and gold groundedness.",
+    "Mutex: corpus/task is chemical CSB text \u2014 distinct from AvGuard/UAVGuard NTSB aviation corpora.",
+    "Some CSB investigation pages returned HTTP 500 during harvest; usable subset documented in provenance.",
+    "Same-type Recall@5 is modest because CSB accident-type labels are coarse and narratives are short."
+  ],
+  "headline": {
+    "bm25_identity_mrr": {
+      "mean": 0.5930704898446835,
+      "ci95": [
+        0.5038500597371566,
+        0.678853046594982
+      ],
+      "n": 93
+    },
+    "bm25_identity_recall@1": {
+      "mean": 0.5268817204301075,
+      "ci95": [
+        0.41935483870967744,
+        0.6236559139784946
+      ],
+      "n": 93
+    },
+    "bm25_type_loo_recall@5": {
+      "mean": 0.09172882921284453,
+      "ci95": [
+        0.06642885052571754,
+        0.1200377415458937
+      ],
+      "n": 92
+    },
+    "bm25_claim_supported_rate": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 93
+    },
+    "bm25_briefing_rouge_l_f1": {
+      "mean": 0.170131716332018,
+      "ci95": [
+        0.16209612007528584,
+        0.1794140080185659
+      ],
+      "n": 93
+    },
+    "bm25_gold_groundedness": {
+      "mean": 0.2011636615549638,
+      "ci95": [
+        0.19250869563538522,
+        0.21006511503073116
+      ],
+      "n": 93
+    },
+    "bm25_planted_unsupported_false_alarm_rate": {
+      "mean": 0.06451612903225806,
+      "ci95": [
+        0.021505376344086023,
+        0.11827956989247312
+      ],
+      "n": 93
+    },
+    "baselines_identity_mrr": {
+      "random": 0.02856716163167776,
+      "tfidf": 0.5778033794162827,
+      "bm25": 0.5930704898446835
+    },
+    "baselines_type_loo_recall@5": {
+      "random": 0.054209292412617224,
+      "tfidf": 0.09693627450980392,
+      "bm25": 0.09172882921284453
+    }
+  }
+}
